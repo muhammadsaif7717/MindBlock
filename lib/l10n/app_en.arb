@@ -1,0 +1,15 @@
+{
+    "@@locale": "en",
+    "appTitle": "MindLock",
+    "@appTitle": {
+        "description": "The title of the application"
+    },
+    "greeting": "Good Morning",
+    "@greeting": {
+        "description": "Greeting message in the dashboard"
+    },
+    "getStarted": "Get Started",
+    "@getStarted": {
+        "description": "Button text to finish onboarding"
+    }
+}

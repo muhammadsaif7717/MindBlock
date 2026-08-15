@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "129266263312",
+    "project_id": "mindlock-f4467",
+    "storage_bucket": "mindlock-f4467.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129266263312:android:2c2265334aaf37240c3195",
+        "android_client_info": {
+          "package_name": "com.mindlock.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "129266263312-4dlhojti4rv31teeftvtj7f9jlpbmacm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mindlock.app",
+            "certificate_hash": "535222a7e7fb3e35baf05565d395149f63da7517"
+          }
+        },
+        {
+          "client_id": "129266263312-5b6u5u8389aqnn1j6vegpd9havg003lh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-srjEXYEKdm-DDIb8Xjb0bwF5WA49aYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "129266263312-5b6u5u8389aqnn1j6vegpd9havg003lh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "129266263312-9mrg7tigg6c6qm3mgjh7qnerk8mgaobs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mindlock.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
