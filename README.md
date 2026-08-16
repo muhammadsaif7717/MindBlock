@@ -2,8 +2,8 @@
   <h1>🧠🔒 MindLock: The Ultimate App Blocker & Screen Time Tracker</h1>
   <p><strong>A fully-free productivity app to block doom-scrolling, manage screen time, and boost focus.</strong></p>
   
-  <a href="https://github.com/muhammadsaif7717/MindLock/releases">
-    <img src="https://img.shields.io/github/v/release/muhammadsaif7717/MindLock?label=Download%20APK&style=for-the-badge&color=success" alt="Download APK" />
+  <a href="https://github.com/muhammadsaif7717/MindBlock/releases">
+    <img src="https://img.shields.io/github/v/release/muhammadsaif7717/MindBlock?label=Download%20APK&style=for-the-badge&color=success" alt="Download APK" />
   </a>
 </div>
 
@@ -18,7 +18,7 @@ Whether you're a student looking for a **study focus app**, a professional fight
 
 You can easily download and install MindLock directly from this repository:
 
-1. Go to the [GitHub Releases Page](../../releases).
+1. Go to the [GitHub Releases Page](https://github.com/muhammadsaif7717/MindBlock/releases).
 2. Download the latest `app-release.apk` file.
 3. Open the downloaded APK on your Android device and select **Install**. *(Note: You may need to enable "Install from Unknown Sources" in your device settings).*
 
