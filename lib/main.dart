@@ -18,7 +18,6 @@ import 'screens/dashboard_screen.dart';
 import 'screens/focus_mode_screen.dart';
 import 'screens/app_blocker_screen.dart';
 import 'screens/challenges_screen.dart';
-import 'screens/premium_screen.dart';
 import 'screens/settings_screen.dart';
 import 'screens/active_focus_screen.dart';
 import 'screens/app_blocked_screen.dart';
@@ -254,17 +253,6 @@ class _MainLayoutState extends State<MainLayout> {
                 Navigator.push(
                   context,
                   MaterialPageRoute(builder: (context) => const PermissionScreen(isFromDrawer: true)),
-                );
-              },
-            ),
-            ListTile(
-              leading: const Icon(Icons.star),
-              title: const Text('Premium Status'),
-              onTap: () {
-                Navigator.pop(context);
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const PremiumScreen()),
                 );
               },
             ),
