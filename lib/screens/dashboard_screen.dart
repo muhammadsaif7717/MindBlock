@@ -3,12 +3,9 @@ import 'package:provider/provider.dart';
 import 'package:app_usage/app_usage.dart';
 import 'package:installed_apps/installed_apps.dart';
 import 'package:installed_apps/app_info.dart';
-import 'dart:typed_data';
 import 'package:flutter/services.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+
 import '../services/auth_service.dart';
-import 'reels_settings_screen.dart';
-import 'focus_mode_screen.dart';
 
 class DashboardScreen extends StatefulWidget {
   final Function(int)? onNavigate;
@@ -23,24 +20,14 @@ class _DashboardScreenState extends State<DashboardScreen> {
   final Map<String, AppInfo> _appInfoCache = {};
   int _totalScreenTimeMinutes = 0;
   bool _isLoading = true;
-  bool _reelsBlockerEnabled = false;
-  static const platform = MethodChannel('com.mindlock.app/blocker');
 
   @override
   void initState() {
     super.initState();
-    _fetchReelsSettings();
     _fetchUsageStats();
   }
 
-  Future<void> _fetchReelsSettings() async {
-    final prefs = await SharedPreferences.getInstance();
-    if (mounted) {
-      setState(() {
-        _reelsBlockerEnabled = prefs.getBool('reels_blocker_enabled') ?? false;
-      });
-    }
-  }
+
 
   Future<void> _fetchUsageStats() async {
     try {

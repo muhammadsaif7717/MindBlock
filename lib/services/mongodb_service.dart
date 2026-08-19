@@ -7,6 +7,7 @@ class MongoDBService {
   static Db? _db;
 
   static Future<void> connect() async {
+    if (_db != null && _db!.isConnected) return;
     try {
       final uri = dotenv.env['MONGODB_URI'];
       final dbName = dotenv.env['MONGODB_DB_NAME'];
@@ -27,7 +28,7 @@ class MongoDBService {
       }
 
       _db = await Db.create(finalUri);
-      await _db!.open();
+      await _db!.open().timeout(const Duration(seconds: 3));
       
       debugPrint("Connected to MongoDB successfully: $dbName");
     } catch (e) {
@@ -49,7 +50,14 @@ class MongoDBService {
     }
   }
 
+  static Future<void> _ensureConnected() async {
+    if (_db == null || !_db!.isConnected) {
+      await connect();
+    }
+  }
+
   static Future<void> saveUser(User user, {bool isPremium = false}) async {
+    await _ensureConnected();
     if (_db == null || !_db!.isConnected) return;
     
     try {
@@ -82,6 +90,7 @@ class MongoDBService {
   }
 
   static Future<void> logLogout(String uid) async {
+    await _ensureConnected();
     if (_db == null || !_db!.isConnected) return;
     try {
       final collection = _db!.collection('users');
@@ -96,6 +105,7 @@ class MongoDBService {
   }
 
   static Future<void> syncBlockedApps(String uid, List<String> blockedApps) async {
+    await _ensureConnected();
     if (_db == null || !_db!.isConnected) return;
     try {
       final collection = _db!.collection('users');

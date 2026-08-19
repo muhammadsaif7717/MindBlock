@@ -91,7 +91,7 @@ class _AppBlockerScreenState extends State<AppBlockerScreen> {
     final query = _searchController.text.toLowerCase();
     
     _filteredApps = _installedApps.where((app) {
-      final nameMatches = (app.name ?? '').toLowerCase().contains(query);
+      final nameMatches = app.name.toLowerCase().contains(query);
       if (!nameMatches) return false;
 
       final isBlocked = _blockedPackages.contains(app.packageName);
@@ -105,7 +105,7 @@ class _AppBlockerScreenState extends State<AppBlockerScreen> {
       final bBlocked = _blockedPackages.contains(b.packageName);
       if (aBlocked && !bBlocked) return -1;
       if (!aBlocked && bBlocked) return 1;
-      return (a.name ?? '').toLowerCase().compareTo((b.name ?? '').toLowerCase());
+      return a.name.toLowerCase().compareTo(b.name.toLowerCase());
     });
   }
 
@@ -256,11 +256,11 @@ class _AppBlockerScreenState extends State<AppBlockerScreen> {
                                 : const Icon(Icons.android),
                           ),
                           title: Text(
-                            app.name ?? 'Unknown App',
+                            app.name,
                             style: const TextStyle(fontWeight: FontWeight.bold),
                           ),
                           subtitle: Text(
-                            app.packageName ?? '',
+                            app.packageName,
                             style: const TextStyle(fontSize: 10),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,

@@ -13,7 +13,6 @@ class _ChallengesScreenState extends State<ChallengesScreen> {
   List<Map<String, dynamic>> _challenges = [];
   int _totalPoints = 0;
   int _earnedPoints = 0;
-  bool _isLoading = true;
 
   @override
   void initState() {
@@ -91,7 +90,6 @@ class _ChallengesScreenState extends State<ChallengesScreen> {
         _challenges = challenges;
         _earnedPoints = earned;
         _totalPoints = total;
-        _isLoading = false;
       });
     }
   }
