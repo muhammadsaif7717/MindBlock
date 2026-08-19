@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="assets/logo.png" width="150" alt="MindLock Logo" />
   <h1>🧠🔒 MindLock: The Ultimate App Blocker & Screen Time Tracker</h1>
   <p><strong>A fully-free productivity app to block doom-scrolling, manage screen time, and boost focus.</strong></p>
   
